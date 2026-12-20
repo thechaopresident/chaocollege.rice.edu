@@ -34,10 +34,11 @@ double-clicking `index.html` — every path on the site is relative.
 index.html            Homepage
 404.html              Served for any missing URL (absolute paths, any depth)
 robots.txt            Allows everything, points at the sitemap
-sitemap.xml           All 16 pages
+sitemap.xml           All 17 public pages (bswb/ is left out on purpose)
 about/  calendar/     One index.html each — structure only, no content
 resources/            Spaces & Equipment (the first section lives here)
-resources/funding/        resources/governance/    resources/support/
+resources/funding/        resources/governance/    resources/forms/
+resources/support/
 oweek/                The newest O-Week (2027)
 oweek/2026/           DragO-Week: the coordinators, the letter, the photographs
 people/               Landing page linking to the six sections below
@@ -47,6 +48,7 @@ people/court/         Floor, class and University Court representatives
 people/committees/    Committees and representatives
 people/student-staff/ RHAs, AJs, PAAs
 people/associates/    Faculty, staff and community associates
+bswb/                 Hidden page linked from the footer (noindex, not in the sitemap)
 brand/
   tokens.css          ★ ALL colors and fonts. The branding swap happens here.
   BRANDING.md         Step-by-step swap checklist
@@ -177,10 +179,11 @@ No color is hardcoded anywhere outside `brand/tokens.css`.
   render tiny inside an empty box. `crest.png` is palette-quantized (the
   artwork is three flat colors plus antialiasing), which takes it from 376KB to
   69KB with no visible difference. The square icons are the trimmed crest
-  letterboxed on a transparent canvas, not cropped, so nothing is cut off. It appears in the nav bar and
-  set between "Chao" and "College" in the hero. Because the crest is drawn in
-  navy on a transparent ground it would vanish against the navy nav bar, so in
-  the header only it sits on a cream plate. Set `crestImage: null` in
+  letterboxed on a transparent canvas, not cropped, so nothing is cut off. It
+  appears in the nav bar and above the wordmark in the hero
+  (`hero.crestPlacement` in `data/site.js`). Because the crest is drawn in navy
+  on a transparent ground it would vanish against the navy nav bar, so in the
+  header only it sits on a cream plate. Set `crestImage: null` in
   `data/site.js` to fall back to a lettered mark.
 - **Motto** — `Una Domus, Multae Viae`, from the crest banner. Set once in
   `data/site.js` (`motto`); rendered in the hero, the footer and the About
@@ -281,15 +284,14 @@ case. Corrected: Improvements, Laundry Room and Student Maintenance
 Representative; and the names Valtierra, Sniezek, Kathy Xie, Asyiah Bray and
 Addmyra Robles. The Laundry Room Representative is now named.
 
-Still open, all straight from the sheet:
+Still open, straight from the sheet:
 
-- `Sophmore Rep` (×2) → *Sophomore*?
 - Three PAAs are marked Head PAA (`Y`) in the data — Ashley Wang, Graham Bixby,
   Jehad Mahmoud — but the flag is no longer displayed anywhere.
 
-Settled since: Prasanna Bendalam is `pb67@rice.edu` throughout; Rex Rutchik and
-Jake Pessin each use the role address where they hold that role and their own
-address elsewhere.
+Settled since: the sheet's `Sophmore Rep` now reads Sophomore; Prasanna
+Bendalam is `pb67@rice.edu` throughout; Rex Rutchik and Jake Pessin each use
+the role address where they hold that role and their own address elsewhere.
 
 From the draft site:
 
@@ -319,7 +321,7 @@ From Rice's own sites:
 
 ### Photos
 
-In place: a hero rendering of the building, 37 portraits in
+In place: a hero rendering of the building, 40 portraits in
 `assets/img/people/`, nine O-Week photographs in `assets/img/oweek/`, the
 coordinators' group photo, and the scene photos across the homepage. Six people
 declined a portrait (`optOut: true`) and some have none yet — both render a

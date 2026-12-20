@@ -51,7 +51,7 @@ tune it without touching any component:
 
 ## 3. Crest — done
 
-`brand/crest-master.png` is the master: 3508x3508, transparent.
+`brand/crest-master.png` is the master: 2000x2000, transparent.
 `assets/img/crest.png`, `crest.webp`, `favicon.png` and `apple-touch-icon.png`
 are generated from it.
 
@@ -62,7 +62,7 @@ Two things that regeneration does, and that matter if you ever redo it by hand:
   a tiny crest floating in an empty box.
 - `crest.png` is palette-quantized. The artwork is three flat colors plus
   antialiasing, so 64 colors is lossless to the eye and takes the file from
-  343KB to 61KB.
+  about 376KB to 69KB.
 
 It is wired into the nav bar and the hero via `crestImage` in `data/site.js`.
 Where it sits in the hero is set by `hero.crestPlacement`: `"above"` (its own
